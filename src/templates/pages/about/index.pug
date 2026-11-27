@@ -13,7 +13,7 @@ block structuredData
       "@context": "https://schema.org",
       "@type": "AboutPage",
       "name": "О нас — VPN-TIME",
-      "description": "YouTube-канал VPN-TIME, проект SINVER и статьи на Хабре.",
+      "description": "Чем отличается VPN-TIME, YouTube-канал, проект SINVER, статьи на Хабре и отзывы.",
       "inLanguage": "ru-RU",
       "url": "https://vtime.pro/about/"
     }
@@ -33,7 +33,55 @@ block content
       .container
         .instructions__info
           .instructions__info-wrapper
+            h2.title Чем VPN-TIME лучше?
+
+            .instructions__info-content
+              p
+                strong Он не лучше. И тем более не хуже. Он просто другой.
+
+              br
+
+              p Большинство VPN-сервисов работают по подписке: платите за месяц, независимо от того, пользовались VPN каждый день или включили его всего пару раз.
+
+              br
+
+              p
+                | С VPN-TIME всё иначе:
+                strong вы покупаете часы, которые расходуются только во время использования VPN.
+                |  А неиспользованное время не сгорает — ни через месяц, ни через год.
+
+              br
+
+              h3 Когда это удобно?
+
+              br
+
+              h3 Если VPN нужен вам лишь иногда
+
+              p Нет смысла каждый месяц платить за то, чем вы редко пользуетесь.
+
+              p Пополните баланс один раз и подключайтесь, когда понадобится. Даже если следующее подключение будет через полгода, оставшиеся часы никуда не исчезнут.
+
+              br
+
+              h3 Если без VPN вам никак
+
+              p Возможно, у вас уже есть любимый VPN, который полностью вас устраивает. И это прекрасно!
+
+              p Но даже самые хорошие сервисы иногда перестают работать. И вы можете использовать VPN-TIME как резервный!
+
+              br
+
+              p
+                strong При этом нет необходимости платить за VPN-TIME как за второй VPN каждый месяц.
+
+              p Достаточно заранее купить небольшое количество часов, которые никогда не сгорят.
+
+
+        .instructions__info
+          .instructions__info-wrapper
             h2.title YouTube-канал
+
             .instructions__info-content
               img.about__youtube-image(
                 src="/img/page/about/youtube.png"
@@ -42,38 +90,71 @@ block content
                 height="392"
                 style="margin-bottom: 20px;"
               )
+
               p На своём канале мы рассказываем о блокировках интернета, технологиях их обхода и о том, что происходит за кулисами VPN-индустрии. Делимся новостями, собственным опытом и интересными историями.
+
             .instructions__info-btn
               a(href="https://www.youtube.com/@VPN-TIME" class="btn btn-green" target="_blank" rel="noopener noreferrer")
                 span.text Перейти на YouTube
 
+
         .instructions__info
           .instructions__info-wrapper
             h2.title SINVER
+
             .instructions__info-content
               img.about__youtube-image(
                 src="/img/page/about/sinver.jpg"
                 alt="SINVER — управление IT-инфраструктурой"
                 style="margin-bottom: 20px;"
               )
+
               p Наш собственный Open Source проект для инвентаризации серверов, IP-адресов, доменов и управления DNS-записями. Разрабатывается как единый источник актуальной информации об IT-инфраструктуре (Source of Truth) и уже используется в VPN-TIME.
+
               p
                 a(href="https://github.com/dvoropaev/SINVER" target="_blank" rel="noopener noreferrer") Исходный код на GitHub
+
               p
                 a(href="https://habr.com/ru/articles/1091816/" target="_blank" rel="noopener noreferrer") Статья о SINVER на Хабре
+
 
         .instructions__info
           .instructions__info-wrapper
             h2.title Статьи
+
             .instructions__info-content
               p На Хабре мы делимся опытом создания и развития VPN-TIME, рассказываем о технических решениях, сложностях и результатах работы.
 
+              br
+
               h3 Как я свой VPN-сервис делал
+
               p История создания VPN-TIME: от идеи собственного VPN до запуска полноценного сервиса. Выбор модели оплаты, разработка инфраструктуры, первые пользователи, расходы и результаты.
+
               p
                 a(href="https://habr.com/ru/articles/895430/" target="_blank" rel="noopener noreferrer") Читать статью на Хабре
 
+              br
+
               h3 Как я свой VPN-сервис развивал
+
               p Продолжение истории VPN-TIME. Переход с OpenVPN на Xray, развитие биллинга, новые технические решения, мониторинг, работа с блокировками и опыт эксплуатации сервиса.
+
               p
                 a(href="https://habr.com/ru/articles/1098798/" target="_blank" rel="noopener noreferrer") Читать статью на Хабре
+
+
+        .instructions__info
+          .instructions__info-wrapper
+            h2.title Обзоры и отзывы
+
+            .instructions__info-content
+              p
+                a(href="https://vpnstatus.site/vpn/vpn-time" target="_blank" rel="noopener noreferrer") VPN Status
+                |  — здесь можно почитать отзывы пользователей о VPN-TIME.
+
+              br
+
+              p
+                a(href="https://providercheck.live/vpn/vpn-time/" target="_blank" rel="noopener noreferrer") ProviderCheck
+                |  — независимая информация о доступности и работе VPN-TIME.
